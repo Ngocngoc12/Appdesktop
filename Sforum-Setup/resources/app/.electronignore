@@ -1,0 +1,19 @@
+# Ignore unnecessary files for packaging
+node_modules
+src
+release-app
+release-new
+release-final
+.git
+.gitignore
+*.md
+*.log
+package-lock.json
+.env
+.vscode
+test
+tests
+__tests__
+coverage
+.nyc_output
+*.map
